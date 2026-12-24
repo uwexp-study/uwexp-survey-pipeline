@@ -1,0 +1,105 @@
+prefix,tier,note
+positive_affect,public,PANAS composite
+negative_affect,public,PANAS composite
+feel_,public,PANAS item (Current Affect)
+phq4,public,PHQ-4
+pss4,public,PSS-4 (EMA)
+pss_,public,PSS (EMA)
+stress,public,Stress & Coping measure
+strategy,public,Coping strategy (Stress & Coping)
+social_interactions,public,Social Interactions
+social_,public,Social Interactions
+community_,public,Community & Online Interaction
+belongingness,public,Belongingness
+emotion_regulation,public,Momentary Emotion Regulation
+resources_,public,Emotional Resources / Wellbeing indicators
+maas,public,Mindful Attention Awareness (state)
+mindful_,public,Mindfulness
+TM_,public,Time Management
+sleep_,public,Daily Sleep Diary
+activity_,public,Activity (contextual)
+CE_,drop,COVID-19 Exposure (EMA): not released
+school_,public,School Engagement
+concern_,public,Student Concerns & Workload
+overallDay_,public,Overall Day Quality
+fatigue_,public,Physical Activity & Fatigue
+exercise_,public,Physical Activity & Fatigue
+indicate,public,emotional-support indicator (PANAS block)
+unfair,dua,Everyday Unfair Treatment (DUA)
+a11y_,drop,Accessibility Barriers (removed from the release)
+alcohol,dua,Alcohol Use (DUA)
+drug,dua,Drug Use (DUA)
+marijuana,dua,Marijuana Use (DUA)
+substance,dua,Substance Use (DUA)
+stimulant_,dua,Substance Use (DUA)
+BDI2,public,BDI-II composite (items handled exactly; suicidal item is DUA)
+CESD,public,CES-D
+STAIS,public,State-Trait Anxiety (state)
+STAI,public,State-Trait Anxiety (trait)
+PSS_,public,Perceived Stress Scale (pre/post)
+PSS,public,Perceived Stress Scale (pre/post)
+UCLA,public,UCLA Loneliness
+2waySSS,public,2-Way Social Support
+SocialFit,public,Sense of Social and Academic Fit
+ISEL12,public,Interpersonal Support Evaluation List-12
+ERQ,public,Emotion Regulation Questionnaire
+RRQ,public,Rumination-Reflection Questionnaire
+RSQ,public,Rumination Scale Questionnaire
+BRS,public,Brief Resilience Scale
+BriefCope,public,Brief COPE
+BriefCOPE,public,Brief COPE
+MAAS,public,Mindful Attention Awareness (trait)
+PSQI,public,Pittsburgh Sleep Quality Index
+SF12,public,SF-12 Health Survey
+CHIPS,public,Cohen-Hoberman Physical Symptoms
+PPH,public,CHIPS poor-physical-health composite
+FSPWB,public,Flourishing / Psychological Well-Being
+GQ,public,Gratitude Questionnaire
+AE_,public,Academic Self-Efficacy / SRL
+PTSD,drop,PCL-PTSD: items not released (composite Public via exact entry; composite-only)
+EDS,drop,Everyday Discrimination: items not released (composite Public via exact entry; composite-only)
+CEDH,drop,Chronic Ed Discrimination: items not released (composite Public via exact entry; composite-only)
+MED,drop,Major Experiences of Discrimination: items not released (composite DUA; composite-only)
+BYAACQ,drop,B-YAACQ: items not released (composite DUA; composite-only)
+CSU,drop,Current Substance Use: items not released (smoking/marijuana composites DUA; composite-only)
+COVID19,dua,COVID-19 Questionnaire (no composite; items DUA)
+SMuse,public,Social Media Use
+BFI10,public,Big-Five Inventory-10
+MLE,drop,Major Life Events: items not released (count/simple summaries DUA; composite-only)
+ACE,drop,"Adverse Childhood Experiences: items not released; derived ACE score DUA (composite-only)"
+foodSecurity,dua,Food Availability & Affordance: items DUA (no composite; no-composite carve-out)
+ethnicity,managed,Demographics: race/ethnicity (DUA)
+race,managed,Demographics: race composite (DUA)
+disability,managed,Demographics/Disability (DUA)
+SES,managed,Demographics: subjective SES (DUA)
+marginalitySES,managed,Demographics: SES-derived (DUA)
+orientation,managed,Demographics: sexual orientation (DUA)
+minority,managed,Demographics: minority status (DUA)
+gender,managed,Demographics: gender (DUA)
+sex,managed,Demographics: sex (DUA)
+foreign_born,managed,Demographics: nativity (DUA)
+college_,managed,Demographics: college (DUA)
+major,managed,Demographics: major (DUA)
+employment,managed,Demographics: employment (DUA)
+income,managed,Demographics: income (DUA)
+financial,managed,Demographics: financial aid (DUA)
+family_size,managed,Demographics: family size (DUA)
+housing,managed,Demographics: housing (DUA)
+student_,managed,Demographics: student status (DUA)
+inhouse,managed,Demographics: household composition (DUA)
+numinhouse,managed,Demographics: household size (DUA)
+generation,managed,Demographics: immigration generation (DUA)
+handedness,managed,Demographics: handedness (DUA)
+relationship,managed,Demographics: relationship status (DUA)
+residence,managed,Demographics: residence (DUA)
+edu,managed,Demographics: education (DUA)
+parent_edu,managed,Demographics: parent education (DUA)
+language,managed,Demographics: language (DUA)
+disrespect,dua,Discrimination-related (DUA)
+chronic,managed,Demographics/health: chronic condition (DUA)
+drs,managed,Disability Resources for Students registration (Disability demographic; By Request)
+second_major,managed,Second major (Major demographic; By Request)
+DTC,managed,Engineering Direct-to-College status (Major demographic; By Request)
+workhours,managed,Employment hours (Employment demographic; By Request)
+workstart,drop,"Employment start date, typed answer; not released"
+workend,drop,"Employment end date, typed answer; not released"

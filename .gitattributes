@@ -1,0 +1,6 @@
+# Consistent line endings across platforms.
+* text=auto eol=lf
+
+# Keep Jupyter notebook diffs clean by stripping outputs and execution counts.
+# One-time setup:  pip install nbstripout && nbstripout --install
+*.ipynb filter=nbstripout

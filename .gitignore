@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# regenerable intermediate (variable_tier.csv is committed; the raw pass is not)
+release_split/variable_tier_generated.csv
+
+# local split output
+results/

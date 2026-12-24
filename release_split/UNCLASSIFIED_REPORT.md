@@ -1,0 +1,86 @@
+# Unclassified-column report (coverage gate)
+
+- Total unclassified columns across 97 in-scope files: **1545**
+- Recognized codebook measures missing only a composite/derived crosswalk row: **1335** (I can auto-classify these)
+- PII / platform-metadata / CSV artifacts (recommend DROP from both tiers): **52**
+- Research columns NOT documented in the 3 codebook PDFs (need a decision): **158**
+
+## A. PII / metadata / artifacts -> recommend DROP
+
+- `%completion`
+- `ID`
+- `PTSDrecorded_date`
+- `Q6_Topics`
+- `REPEAT`
+- `Unnamed: 110`
+- `Unnamed: 112`
+- `Unnamed: 117`
+- `Unnamed: 132`
+- `Unnamed: 139`
+- `Unnamed: 152`
+- `Unnamed: 159`
+- `Unnamed: 160`
+- `Unnamed: 173`
+- `Unnamed: 176`
+- `Unnamed: 177`
+- `Unnamed: 194`
+- `Unnamed: 198`
+- `Unnamed: 205`
+- `Unnamed: 209`
+- `Unnamed: 212`
+- `Unnamed: 216`
+- `Unnamed: 297`
+- `Unnamed: 340`
+- `Unnamed: 344`
+- `Unnamed: 89`
+- `Unnamed: 91`
+- `current_date`
+- `current_time`
+- `duration`
+- `empty_count`
+- `end_date`
+- `feedback_future`
+- `finished_study`
+- `phoneNumber`
+- `program`
+- `service_provider`
+- `sevice_provider`
+- `survey`
+- `survey_subtype`
+- `survey_subtype.1`
+- `survey_subtype.10`
+- `survey_subtype.2`
+- `survey_subtype.3`
+- `survey_subtype.4`
+- `survey_subtype.5`
+- `survey_subtype.6`
+- `survey_subtype.7`
+- `survey_subtype.8`
+- `survey_subtype.9`
+- `timestamp`
+- `timezone`
+
+## B. Undocumented research columns (no codebook entry)
+
+- **AR** (10): `AR_CLUE`, `AR_CLUE_exam`, `AR_CLUE_tutoring`, `AR_CLUE_writing`, `AR_IPL`, `AR_PT`, `AR_SC`, `AR_SSS`, `AR_na`, `AR_other`
+- **BeReal** (1): `BeReal_surveys`
+- **CSE** (1): `CSE`
+- **EDSCEDH** (1): `EDSCEDH`
+- **ENG** (1): `ENG`
+- **FP** (4): `FP_enroll`, `FP_leave`, `FP_transfer`, `FP_withdraw`
+- **FinalReflection** (1): `FinalReflection`
+- **GMM** (3): `GMM_amount`, `GMM_basic_intelligence`, `GMM_change`
+- **MHResources** (1): `MHResources_simple_1yr`
+- **MSLQ** (8): `MSLQ_assignments`, `MSLQ_basic_concepts`, `MSLQ_complex_material`, `MSLQ_diff_course`, `MSLQ_do_well`, `MSLQ_expect`, `MSLQ_grade`, `MSLQ_skills`
+- **PPH** (1): `PPH`
+- **SGM** (70): `SGM_FSR_AttEvents`, `SGM_FSR_VolTime`, `SGM_FSR_future_AttEvents`, `SGM_FSR_future_VolTime`, `SGM_FSR_future_leader`, `SGM_FSR_future_member`, `SGM_FSR_leader`, `SGM_FSR_member`, `SGM_FSR_na`, `SGM_FS_AttEvents`, `SGM_FS_VolTime`, `SGM_FS_future_AttEvents`, `SGM_FS_future_VolTime`, `SGM_FS_future_leader`, `SGM_FS_future_member`, `SGM_FS_leader`, `SGM_FS_member`, `SGM_FS_na`, `SGM_group_AttEvents`, `SGM_group_VolTime`, `SGM_group_future_AttEvents`, `SGM_group_future_VolTime`, `SGM_group_future_leader`, `SGM_group_future_member`, `SGM_group_leader`, `SGM_group_member`, `SGM_group_na`, `SGM_most`, `SGM_neither_AttEvents`, `SGM_neither_VolTime`, `SGM_neither_leader`, `SGM_neither_member`, `SGM_other_AttEvents`, `SGM_other_VolTime`, `SGM_other_future_AttEvents`, `SGM_other_future_VolTime`, `SGM_other_future_leader`, `SGM_other_future_member`, `SGM_other_leader`, `SGM_other_member`, `SGM_other_na`, `SGM_recommend`, `SGM_sports_AttEvents`, `SGM_sports_VolTime`, `SGM_sports_future_AttEvents`, `SGM_sports_future_VolTime`, `SGM_sports_future_leader`, `SGM_sports_future_member`, `SGM_sports_leader`, `SGM_sports_member`, `SGM_sports_na`, `SGM_study_AttEvents`, `SGM_study_VolTime`, `SGM_study_future_AttEvents`, `SGM_study_future_VolTime`, `SGM_study_future_leader`, `SGM_study_future_member`, `SGM_study_leader`, `SGM_study_member`, `SGM_study_na`, `SGM_time`, `SGM_vol_AttEvents`, `SGM_vol_VolTime`, `SGM_vol_future_AttEvents`, `SGM_vol_future_VolTime`, `SGM_vol_future_leader`, `SGM_vol_future_member`, `SGM_vol_leader`, `SGM_vol_member`, `SGM_vol_na`
+- **STEM** (1): `STEM`
+- **affectForecast** (3): `affectForecast_higher`, `affectForecast_lower`, `affectForecast_same`
+- **change** (2): `change_major_why`, `change_major_yesno`
+- **direct** (1): `direct_admit_CSE`
+- **enrolled** (11): `enrolled_BeReal_fall`, `enrolled_BeReal_other`, `enrolled_BeReal_winter`, `enrolled_CSE_sidecar`, `enrolled_CSE_stars`, `enrolled_CSE_startup`, `enrolled_CSE_workshop`, `enrolled_Camp_seminar`, `enrolled_Engr_191`, `enrolled_Engr_192`, `enrolled_na`
+- **grad** (9): `grad_2021`, `grad_plans_confidence`, `grad_plans_current`, `grad_plans_highered`, `grad_plans_major`, `grad_plans_new`, `grad_plans_other`, `grad_plans_unknown`, `grad_satisfied`
+- **remote** (24): `remote_lecture`, `remote_lecture_convenience`, `remote_lecture_convenience_morning`, `remote_lecture_convenience_sun`, `remote_lecture_convenience_wed`, `remote_lecture_health_concerns`, `remote_lecture_health_concerns_morning`, `remote_lecture_health_concerns_sun`, `remote_lecture_health_concerns_wed`, `remote_lecture_morning`, `remote_lecture_other`, `remote_lecture_other_morning`, `remote_lecture_other_sun`, `remote_lecture_other_text`, `remote_lecture_other_text_morning`, `remote_lecture_other_text_sun`, `remote_lecture_other_text_wed`, `remote_lecture_other_wed`, `remote_lecture_requested`, `remote_lecture_requested_morning`, `remote_lecture_requested_sun`, `remote_lecture_requested_wed`, `remote_lecture_sun`, `remote_lecture_wed`
+- **resilience** (3): `resilience_bereal`, `resilience_other`, `resilience_peer`
+- **vulnerability** (1): `vulnerability`
+- **work** (1): `work_situation_covid`

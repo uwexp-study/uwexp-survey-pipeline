@@ -1,0 +1,1320 @@
+variable_name,measure,is_free_text,tier,notes
+BFI10_reserved,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_trusting,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_lazy,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_relaxed,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_artistic,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_outgoing,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_nitpicker,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_thorough,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_nervous,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BFI10_imaginative,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+gender,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+gender_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+sex,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_white,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_white_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_black,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_black_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_african,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_african_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_latinx,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_latinx_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_asian,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_asian_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_east_asian,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_east_asian_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_south_asian,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_south_asian_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_middleeastern_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_hawaii_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_hawaii,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_pacificIsl,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_native,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_native_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_alaska,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_alaska_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_other,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_other_text,,True,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+ethnicity_na,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+age,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+handedness,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+USborn,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+UScitizen,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+USyears,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+residence_location,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+numinhouse,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+inhouse_spouse,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+inhouse_kid,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+inhouse_parents,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+inhouse_relatives,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+inhouse_nonRelatives,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+student_international,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+student_veteran,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+student_athlete,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+student_commuter,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+student_fratsoror,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+student_disabled,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+student_1stGen,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+generation,,False,managed,"no measure tier resolved; banner-fill: demographic, managed access (not deposited)"
+disability_confirm,Disability,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_not,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_sensory,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_mobility,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_learning,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_mental,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_na,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_ADHD,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_autism,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_blind,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_deaf,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_health_condition,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_speech,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+drs_registered,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+drs_services,How do you describe your disability/ability status?,False,drop,typed demographic answer; not released
+parent_edu_parent1,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+parent_edu_parent2,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+parent_edu_mother,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+parent_edu_father,How do you describe your disability/ability status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_english,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_spanish,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_portuguese,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_japanese,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_mandarin,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_cantonese,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_korean,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_hindi,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_french,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_german,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_dutch,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_russian,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_filipino,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_vietnamese,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_other,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_na,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_text,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),True,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_CaS,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_built_env,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_biz,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_edu,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_eng,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_env,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_allen,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_is,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_med,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_nursing,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_public_health,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_social_work,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_na,What language do you usually speak at home?/Which languages do you usually speak at home? (Mark all that apply),False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+major_status,What is your major status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+major_status_text,What is your major status?,True,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+major,What is your major status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+second_major_yesno,What is your major status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+second_major,What is your major status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+DTC,What is your major status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+employment_oncampus,What is your current employment status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+employment_workstudy,What is your current employment status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+employment_neither,What is your current employment status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+workhours,What is your current employment status?,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+workstart,"Please specify the approximate dates of employment (in the format mm/dd/yyyy):
+1(Start Date), 2(End Date)",False,drop,typed demographic answer; not released
+workend,"Please specify the approximate dates of employment (in the format mm/dd/yyyy):
+1(Start Date), 2(End Date)",False,drop,typed demographic answer; not released
+financial_aid,Financial Information,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+income,Financial Information,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+family_size,Financial Information,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung1,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung2,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung3,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung4,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung5,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung6,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung7,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung8,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung9,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung10,SES_Ladder,False,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+BDI2_sadness,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_pessimism,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_failure,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_pleasure,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_guilt,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_punishment,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_self_dislike,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_self_criticalness,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_suicidal,,False,drop,no measure tier resolved; suicidal-ideation item; not released (composite only)
+BDI2_crying,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_agitation,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_interest,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_indecisiveness,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_worth,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_energy,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_sleep,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_irritability,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_appetite,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_concentration,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_fatigue,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+BDI2_sex,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_bothered,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_appetite,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_blues,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_good,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_concentration,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_depressed,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_effort,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_hopeful,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_failure,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_restless,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_happy,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_lesstalk,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_fearful,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_lonely,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_unfriendly,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_life,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_crying,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_sad,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_dislike,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+CESD_get_going,,False,public,no measure tier resolved; banner-fill: measure=Public (xlsx)
+STAIS_tense,State-Trait Anxiety Inventory,False,public,
+STAIS_strained,State-Trait Anxiety Inventory,False,public,
+STAIS_ease,State-Trait Anxiety Inventory,False,public,
+STAIS_upset,State-Trait Anxiety Inventory,False,public,
+STAIS_calm,State-Trait Anxiety Inventory,False,public,
+STAIS_misfortunes,State-Trait Anxiety Inventory,False,public,
+STAIS_satisfied,State-Trait Anxiety Inventory,False,public,
+STAIS_frightened,State-Trait Anxiety Inventory,False,public,
+STAIS_comfortable,State-Trait Anxiety Inventory,False,public,
+STAIS_selfconfident,State-Trait Anxiety Inventory,False,public,
+STAIS_nervous,State-Trait Anxiety Inventory,False,public,
+STAIS_jittery,State-Trait Anxiety Inventory,False,public,
+STAIS_indecisive,State-Trait Anxiety Inventory,False,public,
+STAIS_relaxed,State-Trait Anxiety Inventory,False,public,
+STAIS_content,State-Trait Anxiety Inventory,False,public,
+STAIS_worried,State-Trait Anxiety Inventory,False,public,
+STAIS_confused,State-Trait Anxiety Inventory,False,public,
+STAIS_steady,State-Trait Anxiety Inventory,False,public,
+STAI_nervous,State-Trait Anxiety Inventory,False,public,
+STAI_satisfied,State-Trait Anxiety Inventory,False,public,
+STAI_wish4happy,State-Trait Anxiety Inventory,False,public,
+STAI_failure,State-Trait Anxiety Inventory,False,public,
+STAI_rested,State-Trait Anxiety Inventory,False,public,
+STAI_calm,State-Trait Anxiety Inventory,False,public,
+STAI_overwhelmed,State-Trait Anxiety Inventory,False,public,
+STAI_worry,State-Trait Anxiety Inventory,False,public,
+STAI_happy,State-Trait Anxiety Inventory,False,public,
+STAI_disturbing,State-Trait Anxiety Inventory,False,public,
+STAI_lackconfidence,State-Trait Anxiety Inventory,False,public,
+STAI_decisive,State-Trait Anxiety Inventory,False,public,
+STAI_inadequate,State-Trait Anxiety Inventory,False,public,
+STAI_content,State-Trait Anxiety Inventory,False,public,
+STAI_bothering,State-Trait Anxiety Inventory,False,public,
+STAI_disappointed,State-Trait Anxiety Inventory,False,public,
+STAI_steady,State-Trait Anxiety Inventory,False,public,
+STAI_tension,State-Trait Anxiety Inventory,False,public,
+PSS_upset,Perceived Stress Scale (PSS),False,public,
+PSS_no_control,Perceived Stress Scale (PSS),False,public,
+PSS_nervous,Perceived Stress Scale (PSS),False,public,
+PSS_hassles,Perceived Stress Scale (PSS),False,public,
+PSS_coping,Perceived Stress Scale (PSS),False,public,
+PSS_confident,Perceived Stress Scale (PSS),False,public,
+PSS_your_way,Perceived Stress Scale (PSS),False,public,
+PSS_cannot_cope,Perceived Stress Scale (PSS),False,public,
+PSS_control_irritations,Perceived Stress Scale (PSS),False,public,
+PSS_on_top,Perceived Stress Scale (PSS),False,public,
+PSS_angry,Perceived Stress Scale (PSS),False,public,
+PSS_accomplishments,Perceived Stress Scale (PSS),False,public,
+PSS_control_time,Perceived Stress Scale (PSS),False,public,
+PSS_pileup,Perceived Stress Scale (PSS),False,public,
+UCLA_intune,Short-form UCLA Loneliness Scale,False,public,
+UCLA_companion,Short-form UCLA Loneliness Scale,False,public,
+UCLA_none2turn,Short-form UCLA Loneliness Scale,False,public,
+UCLA_in_common,Short-form UCLA Loneliness Scale,False,public,
+UCLA_alone,Short-form UCLA Loneliness Scale,False,public,
+UCLA_group,Short-form UCLA Loneliness Scale,False,public,
+UCLA_not_close,Short-form UCLA Loneliness Scale,False,public,
+UCLA_interests,Short-form UCLA Loneliness Scale,False,public,
+UCLA_outgoing,Short-form UCLA Loneliness Scale,False,public,
+UCLA_close2people,Short-form UCLA Loneliness Scale,False,public,
+UCLA_leftout,Short-form UCLA Loneliness Scale,False,public,
+UCLA_notknown,Short-form UCLA Loneliness Scale,False,public,
+UCLA_relationships,Short-form UCLA Loneliness Scale,False,public,
+UCLA_find_companion,Short-form UCLA Loneliness Scale,False,public,
+UCLA_shy,Short-form UCLA Loneliness Scale,False,public,
+UCLA_isolated,Short-form UCLA Loneliness Scale,False,public,
+UCLA_understand,Short-form UCLA Loneliness Scale,False,public,
+UCLA_not_with_you,Short-form UCLA Loneliness Scale,False,public,
+UCLA_people2talk,Short-form UCLA Loneliness Scale,False,public,
+UCLA_people2turn,Short-form UCLA Loneliness Scale,False,public,
+2waySSS_can_talk,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_can_share,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_can_lean,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_emotional,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_can_trust,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_helping,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_cheering,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_worthwhile,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_valued,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_listener,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_trusted,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_comforting,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_confidant,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_not_stranded,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_looked_after,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_assisted,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_supported,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_backing,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_caring,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_helper,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_financer,2-Way Social Support Scale (2-way SSS),False,public,
+2waySSS_experience,2-Way Social Support Scale (2-way SSS),False,public,
+SocialFit_accepted,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_outsider,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_others_know,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_think_same,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_mystery,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_alienated,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_fit,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_success,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_profs,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_agreeable,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_belonging,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_do_well,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_prof_likes,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_comfortable,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_liked,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_can_do_well,Sense of Social and Academic Fit Scale (social fit),False,public,
+SocialFit_similar,Sense of Social and Academic Fit Scale (social fit),False,public,
+ISEL12_trip,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_share,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_chores,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_advice,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_movie,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_suggestions,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_invited,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_care,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_lunch,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_stranded,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_crisis,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ISEL12_moving,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_change_pos,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_sealedup,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_change_neg,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_conceal_pos,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_calm,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_suppress,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_reappraisal_pos,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_reframing,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_conceal_neg,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+ERQ_reappraisal_neg,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_attention,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_rehash,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_obsessed,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_replay,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_ruminate,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_done,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_playback,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_reevaluate,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_no_ruminate,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_shut,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_relive,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_embarrassed,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_no_abstract,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_no_meditate,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_innerself,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_fascinate,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_no_introspective,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_selfanalysis,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_introspecive,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_no_selfanalysis,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_selfinquisitive,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_meditate,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_philosophical,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RRQ_contemplate,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_deserve,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_analyze,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_react,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_away,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_journal,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_wishing,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_problems,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_handle,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_personality,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+RSQ_think_alone,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+BRS_bounce,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+BRS_notthrough,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+BRS_recover,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+BRS_notback,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+BRS_through,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+BRS_notover,Interpersonal Support Evaluation List-12 (ISEL-12),False,public,
+BriefCOPE_work,Brief COPE,False,public,
+BriefCOPE_change,Brief COPE,False,public,
+BriefCOPE_deny,Brief COPE,False,public,
+BriefCOPE_substance2feel,Brief COPE,False,public,
+BriefCOPE_emotional,Brief COPE,False,public,
+BriefCOPE_giveup,Brief COPE,False,public,
+BriefCOPE_action,Brief COPE,False,public,
+BriefCOPE_refuse,Brief COPE,False,public,
+BriefCOPE_lashout,Brief COPE,False,public,
+BriefCOPE_instrumental,Brief COPE,False,public,
+BriefCOPE_substance2go,Brief COPE,False,public,
+BriefCOPE_reframing,Brief COPE,False,public,
+BriefCOPE_selfcriticize,Brief COPE,False,public,
+BriefCOPE_plan,Brief COPE,False,public,
+BriefCOPE_comfort,Brief COPE,False,public,
+BriefCOPE_nocope,Brief COPE,False,public,
+BriefCOPE_reappraisal,Brief COPE,False,public,
+BriefCOPE_jokes,Brief COPE,False,public,
+BriefCOPE_distraction,Brief COPE,False,public,
+BriefCOPE_accept,Brief COPE,False,public,
+BriefCOPE_letout,Brief COPE,False,public,
+BriefCOPE_spiritual,Brief COPE,False,public,
+BriefCOPE_advice,Brief COPE,False,public,
+BriefCOPE_learning_livewith,Brief COPE,False,public,
+BriefCOPE_steps,Brief COPE,False,public,
+BriefCOPE_selfblame,Brief COPE,False,public,
+BriefCOPE_pray,Brief COPE,False,public,
+BriefCOPE_fun,Brief COPE,False,public,
+BriefCOPE_experience,Brief COPE,False,public,
+MAAS_unaware,Brief COPE,False,public,
+MAAS_careless,Brief COPE,False,public,
+MAAS_zonedout,Brief COPE,False,public,
+MAAS_inattentive,Brief COPE,False,public,
+MAAS_unconcious,Brief COPE,False,public,
+MAAS_forgetful,Brief COPE,False,public,
+MAAS_automatic,Brief COPE,False,public,
+MAAS_rushed,Brief COPE,False,public,
+MAAS_lost_touch,Brief COPE,False,public,
+MAAS_lost_attention,Brief COPE,False,public,
+MAAS_listen,Brief COPE,False,public,
+MAAS_autopilot,Brief COPE,False,public,
+MAAS_preoccupied,Brief COPE,False,public,
+MAAS_noattention,Brief COPE,False,public,
+MAAS_snacking,Brief COPE,False,public,
+PSQI_2bed,Sleep,False,public,
+PSQI_2sleep,Sleep,False,public,
+PSQI_wakeup,Sleep,False,public,
+PSQI_duration_text,Sleep,True,public,free-text override; insensitive sleep time/duration free-text (PI review)
+PSQI_2fall,Sleep,False,public,
+PSQI_awaken,Sleep,False,public,
+PSQI_bathroom,Sleep,False,public,
+PSQI_breathe,Sleep,False,public,
+PSQI_snore,Sleep,False,public,
+PSQI_cold,Sleep,False,public,
+PSQI_hot,Sleep,False,public,
+PSQI_pain,Sleep,False,public,
+PSQI_quality,Sleep,False,public,
+PSQI_medicine,Sleep,False,public,
+PSQI_drowsy,Sleep,False,public,
+PSQI_enthusiasm,Sleep,False,public,
+PSQI_partner,Sleep,False,public,
+PSQI_partner_snore,Sleep,False,public,
+PSQI_partner_breathe,Sleep,False,public,
+PSQI_partner_legs,Sleep,False,public,
+PSQI_partner_confusion,Sleep,False,public,
+SF12_general,Sleep,False,public,
+SF12_move,Sleep,False,public,
+SF12_climb,Sleep,False,public,
+SF12_physical_less,Sleep,False,public,
+SF12_physical_limited,Sleep,False,public,
+SF12_physical_careless,Sleep,False,public,
+SF12_emotional_less,Sleep,False,public,
+SF12_emotional_careless,Sleep,False,public,
+SF12_pain,Sleep,False,public,
+SF12_peaceful,Sleep,False,public,
+SF12_energy,Sleep,False,public,
+SF12_downhearted,Sleep,False,public,
+SF12_social,Sleep,False,public,
+CHIPS_sleep,Sleep,False,public,
+CHIPS_weight,Sleep,False,public,
+CHIPS_back,Sleep,False,public,
+CHIPS_constipation,Sleep,False,public,
+CHIPS_dizziness,Sleep,False,public,
+CHIPS_diarrhea,Sleep,False,public,
+CHIPS_faintness,Sleep,False,public,
+CHIPS_fatigue,Sleep,False,public,
+CHIPS_headache,Sleep,False,public,
+CHIPS_migraine,Sleep,False,public,
+CHIPS_nausea,Sleep,False,public,
+CHIPS_indigestion,Sleep,False,public,
+CHIPS_stomach,Sleep,False,public,
+CHIPS_hot_cold,Sleep,False,public,
+CHIPS_trembling,Sleep,False,public,
+CHIPS_heart,Sleep,False,public,
+CHIPS_appetite,Sleep,False,public,
+CHIPS_breath,Sleep,False,public,
+CHIPS_numbness,Sleep,False,public,
+CHIPS_weak,Sleep,False,public,
+CHIPS_heartburn,Sleep,False,public,
+CHIPS_energy,Sleep,False,public,
+CHIPS_stuffy,Sleep,False,public,
+CHIPS_vision,Sleep,False,public,
+CHIPS_soreness,Sleep,False,public,
+CHIPS_cramps,Sleep,False,public,
+CHIPS_pain,Sleep,False,public,
+CHIPS_acne,Sleep,False,public,
+CHIPS_bruises,Sleep,False,public,
+CHIPS_nosebleed,Sleep,False,public,
+CHIPS_muscles,Sleep,False,public,
+CHIPS_ligaments,Sleep,False,public,
+CHIPS_cold,Sleep,False,public,
+FSPWB_purposeful,Sleep,False,public,
+FSPWB_social,Sleep,False,public,
+FSPWB_engaged,Sleep,False,public,
+FSPWB_caring,Sleep,False,public,
+FSPWB_capable,Sleep,False,public,
+FSPWB_good,Sleep,False,public,
+FSPWB_optimistic,Sleep,False,public,
+FSPWB_respected,Sleep,False,public,
+GQ_thankful,Sleep,False,public,
+GQ_grateful,Sleep,False,public,
+GQ_not_grateful,Sleep,False,public,
+GQ_grateful2people,Sleep,False,public,
+GQ_appreciative,Sleep,False,public,
+GQ_hardly_grateful,Sleep,False,public,
+foodSecurity_balanced,Food Security (Food Availability & Affordance),False,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_skip,Food Security (Food Availability & Affordance),False,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_eat_less,Food Security (Food Availability & Affordance),False,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_hungry,Food Security (Food Availability & Affordance),False,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_resource,Food Security (Food Availability & Affordance),False,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_resource_yes,Food Security (Food Availability & Affordance),False,drop,free-text (names a specific resource); not released
+foodSecurity_resource_no,Food Security (Food Availability & Affordance),False,drop,free-text (explains why not); not released
+foodSecurity_ask_others,Food Security (Food Availability & Affordance),False,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+AE_homework,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_study,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_concentrate,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_notes,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_library,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_plan,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_organize,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_remember,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_study_area,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_motivation,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_discussions,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_schedule,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_notetaking,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_performance,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_good_skill,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_good_student,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_good_academic,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_interested,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+AE_capable,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,public,
+PTSD_memories,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_dreams,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_reliving,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_upset,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_reaction,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_avoid_internal,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_avoid_external,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_memoryloss,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_disbelief,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_blame,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_shame,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_loss_interest,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_cutoff,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_no_positive,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_irritable,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_risky,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_vigilant,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_startled,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_concentration,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_sleep,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_courtesy,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_respect,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_service,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_not_smart,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_afraid,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_dishonest,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_lookdown,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_insulted,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_threatened,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_covid,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_national,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_gender,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_race,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_age,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_religion,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_height,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_weight,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_orientation,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_income,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_intelligence,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_major,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_learning,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_disability,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_appearance,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_view,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_what,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_why,Academic Self Efficacy and Efficacy for Self Regulated Learning,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_job,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_opinion,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_watched,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_supervisor_joke,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_supervisor_joke2,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_peer_joke,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_peer_joke2,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_work,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_ignored,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_lookdown,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_privilege,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_embarassed,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_sad,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_angry,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_hurt,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_scared,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_humiliated,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_vengeful,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_inferior,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_resigned,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_indifferent,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_feelings,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_stress,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_act,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_prove,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_accept,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_advice,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_blame,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_socialize,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_noidea,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_noblame,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_distract,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_faceoff,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_stuck,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_coping,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_education,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_scholarship,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_inferior,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_national,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_gender,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_race,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_age,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_religion,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_height,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_weight,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_orientation,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_income,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_intelligence,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_major,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_learning,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_disability,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_appearance,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_view,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_insult,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_hurt,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_slap,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_marks,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_sexual,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_be_sexual,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_attempt_intercourse,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_intercourse,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_alcoholic,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_drugs,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_depressed,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_suicidal,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_mistreat,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_hit,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_repeat,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_threat,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_imprisoned,Chronic Education Discrimination and Harassment (CEDH),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_embarrassing,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_hangover,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_thrownup,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_unplanned,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_risky,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_passout,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_more,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_regret,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_memory,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_driving,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_absent,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_sex,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_limit,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_rude,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_displaced,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_selfblame,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_tired,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_work,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_time,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_neglect,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_conflict,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_overweight,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_appearance,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_breakfast,The Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ),False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke,Smoking,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke_everyday,Smoking,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke_amount,Smoking,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke_days,Smoking,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoking_length,Smoking,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoking_length_text,Smoking,True,drop,free-text override; sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoking_age,Smoking,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_nicotine_yesno,Other Nicotine,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_nicotine_type,Other Nicotine,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_nicotine_freq,Other Nicotine,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_freq,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_number,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_alone,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_alone_prc,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_age,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_intoxicated,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_regular,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_amount,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_injured,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_cutdown,Alcohol,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_use,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_days30,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_daysweek,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_last30,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_times,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_high,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_high_hours,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_days_text,Marijuana,True,drop,free-text override; sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_money_text,Marijuana,True,drop,free-text override; sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_morning,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_afternoon,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_evening,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_night,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_na,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_alcohol,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_method,Marijuana,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_choose_major_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_change_major_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_drop_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_missclass_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_disagree_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_cheating_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_workload_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_grades_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_repeat_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_partner_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_roommate_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_family_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_divorce_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_see_family_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_family_health_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_death_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_illness_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_injury_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_partner_never,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_pregnant_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_legal_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_income_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_financial_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_living_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_assault_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_sexual_assault_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_rape_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_violence_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_weapon_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_ridicule_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_bystander_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_other_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_homicide_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_support_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_neglected_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_alcoholic_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_drugs_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_mental_ill_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_prison_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_tension_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_isolated_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_family_positive_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_quarantine_family_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_positive_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_quarantine_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_family_income_loss_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_income_loss_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_housing_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_hurt_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_online_stalking_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_sexual_harassment_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_discrimination_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_family_suicide_x,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_seek_support,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_role,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_distraction,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_giveup,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_accept,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_feelings,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_change,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_emotional_support,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_deny,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_letout,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_substance,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_reappraisal,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_advice,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_selfblame,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_pray,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_humor,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_noidea,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_text,MLE - Major Life events,True,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_type,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_when,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_start,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_most_diff_when,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_end,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_count,MLE - Major Life events,False,dua,scale summary/composite DUA (individual items not released)
+MLE_count_text,MLE - Major Life events,True,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_stress,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_control,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_threat,MLE - Major Life events,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+COVID19_condition,MLE - Major Life events,False,dua,
+COVID19_winter_degree,MLE - Major Life events,False,dua,
+COVID19_winter_graduation,MLE - Major Life events,False,dua,
+COVID19_winter_grade,MLE - Major Life events,False,dua,
+COVID19_winter_visa,MLE - Major Life events,False,dua,
+COVID19_winter_status,MLE - Major Life events,False,dua,
+COVID19_winter_admissions,MLE - Major Life events,False,dua,
+COVID19_winter_aid,MLE - Major Life events,False,dua,
+COVID19_winter_academics,MLE - Major Life events,False,dua,
+COVID19_classes,MLE - Major Life events,False,dua,
+COVID19_finals,MLE - Major Life events,False,dua,
+COVID19_credits,MLE - Major Life events,False,dua,
+COVID19_spring_degree,MLE - Major Life events,False,dua,
+COVID19_spring_graduation,MLE - Major Life events,False,dua,
+COVID19_spring_grade,MLE - Major Life events,False,dua,
+COVID19_spring_visa,MLE - Major Life events,False,dua,
+COVID19_spring_status,MLE - Major Life events,False,dua,
+COVID19_spring_admissions,MLE - Major Life events,False,dua,
+COVID19_spring_aid,MLE - Major Life events,False,dua,
+COVID19_spring_academics,MLE - Major Life events,False,dua,
+COVID19_degree,MLE - Major Life events,False,dua,
+COVID19_graduation,MLE - Major Life events,False,dua,
+COVID19_GPA,MLE - Major Life events,False,dua,
+COVID19_impact_visa,MLE - Major Life events,False,dua,
+COVID19_admissions,MLE - Major Life events,False,dua,
+COVID19_financial_aid,MLE - Major Life events,False,dua,
+COVID19_opportunities,MLE - Major Life events,False,dua,
+COVID19_impact_other,MLE - Major Life events,False,dua,
+COVID19_impact_other_text,MLE - Major Life events,True,dua,
+COVID19_guidance,MLE - Major Life events,False,dua,
+COVID19_stress,MLE - Major Life events,False,dua,
+COVID19_travel,MLE - Major Life events,False,dua,
+COVID19_home,MLE - Major Life events,False,dua,
+COVID19_work,MLE - Major Life events,False,dua,
+COVID19_school,MLE - Major Life events,False,dua,
+COVID19_visa,MLE - Major Life events,False,dua,
+COVID19_time_family,MLE - Major Life events,False,dua,
+COVID19_time_oldfriends,MLE - Major Life events,False,dua,
+COVID19_time_collegefriends,MLE - Major Life events,False,dua,
+COVID19_new_support,MLE - Major Life events,False,dua,
+COVID19_active,MLE - Major Life events,False,dua,
+COVID19_outdoors,MLE - Major Life events,False,dua,
+COVID19_creative,MLE - Major Life events,False,dua,
+COVID19_learning,MLE - Major Life events,False,dua,
+COVID19_new_activities,MLE - Major Life events,False,dua,
+COVID19_appreciate,MLE - Major Life events,False,dua,
+COVID19_injuries,MLE - Major Life events,False,dua,
+COVID19_substance,MLE - Major Life events,False,dua,
+COVID19_volunteer,MLE - Major Life events,False,dua,
+COVID19_donate,MLE - Major Life events,False,dua,
+COVID19_meaning,MLE - Major Life events,False,dua,
+COVID19_efficiency,MLE - Major Life events,False,dua,
+COVID19_notifyinstall,MLE - Major Life events,False,dua,
+COVID19_notify_privacy,MLE - Major Life events,False,dua,
+COVID19_notify_tracking,MLE - Major Life events,False,dua,
+COVID19_notify_trust,MLE - Major Life events,False,dua,
+COVID19_notify_unsure,MLE - Major Life events,False,dua,
+COVID19_notify_anxiety,MLE - Major Life events,False,dua,
+COVID19_notify_location,MLE - Major Life events,False,dua,
+COVID19_notify_unaware,MLE - Major Life events,False,dua,
+COVID19_notify_other,MLE - Major Life events,False,dua,
+COVID19_notify_other_text,MLE - Major Life events,True,dua,
+COVID19_self_participation,MLE - Major Life events,False,dua,
+COVID19_self_econ,MLE - Major Life events,False,dua,
+COVID19_self_physical,MLE - Major Life events,False,dua,
+COVID19_self_mental,MLE - Major Life events,False,dua,
+COVID19_family_participation,MLE - Major Life events,False,dua,
+COVID19_family_econ,MLE - Major Life events,False,dua,
+COVID19_family_physical,MLE - Major Life events,False,dua,
+COVID19_family_mental,MLE - Major Life events,False,dua,
+COVID19_blm_participation,MLE - Major Life events,False,dua,
+COVID19_blm_econ,MLE - Major Life events,False,dua,
+COVID19_blm_physical,MLE - Major Life events,False,dua,
+COVID19_blm_mental,MLE - Major Life events,False,dua,
+SMuse_on_facebook,Social Media Use,False,public,
+SMuse_on_twitter,Social Media Use,False,public,
+SMuse_on_instagram,Social Media Use,False,public,
+SMuse_on_snapchat,Social Media Use,False,public,
+SMuse_2facebook,Social Media Use,False,public,
+SMuse_2twitter,Social Media Use,False,public,
+SMuse_2instagram,Social Media Use,False,public,
+SMuse_2snapchat,Social Media Use,False,public,
+SMuse_direct,Social Media Use,False,public,
+SMuse_sms,Social Media Use,False,public,
+SMuse_chat,Social Media Use,False,public,
+SMuse_calls,Social Media Use,False,public,
+SMuse_face2face,Social Media Use,False,public,
+SMuse_diaries,Social Media Use,False,public,
+SMuse_diaries_public,Social Media Use,False,public,
+SMuse_email_school,Social Media Use,False,public,
+SMuse_email_work,Social Media Use,False,public,
+SMuse_email_personal,Social Media Use,False,public,
+SMuse_friends,Social Media Use,False,public,
+SMuse_acquaintances,Social Media Use,False,public,
+SMuse_information,Social Media Use,False,public,
+SMuse_presence,Social Media Use,False,public,
+SMuse_boredom,Social Media Use,False,public,
+SMuse_break,Social Media Use,False,public,
+SMuse_periphery,Social Media Use,False,public,
+SMuse_stress,Social Media Use,False,public,
+SMuse_community,Social Media Use,False,public,
+SMuse_covid_anxiety,Social Media Use,False,public,
+SMuse_covid_info,Social Media Use,False,public,
+SMuse_covid_stats,Social Media Use,False,public,
+SMuse_covid_stories,Social Media Use,False,public,
+SMuse_covid_research,Social Media Use,False,public,
+SMuse_covid_blog,Social Media Use,False,public,
+SMuse_covid_news,Social Media Use,False,public,
+SMuse_covid_official,Social Media Use,False,public,
+SMuse_comments,Social Media Use,False,public,
+SMuse_cope,Social Media Use,False,public,
+SMuse_support,Social Media Use,False,public,
+SMuse_meetup,Social Media Use,False,public,
+SMuse_most,Social Media Use,False,public,
+feel_anxious,Current Affect (PANAS-SF),False,public,
+feel_depressed,Current Affect (PANAS-SF),False,public,
+feel_frustrated,Current Affect (PANAS-SF),False,public,
+feel_happy,Current Affect (PANAS-SF),False,public,
+feel_overwhelmed,Current Affect (PANAS-SF),False,public,
+feel_lonely,Current Affect (PANAS-SF),False,public,
+feel_connected,Current Affect (PANAS-SF),False,public,
+feel_scared,Current Affect (PANAS-SF),False,public,
+feel_interested,Current Affect (PANAS-SF),False,public,
+feel_enthusiastic,Current Affect (PANAS-SF),False,public,
+feel_determined,Current Affect (PANAS-SF),False,public,
+feel_inspired,Current Affect (PANAS-SF),False,public,
+feel_strong,Current Affect (PANAS-SF),False,public,
+indicate,Current Affect (PANAS-SF),False,public,
+phq4_anxious,Current Affect (PANAS-SF),False,public,
+phq4_worry,Current Affect (PANAS-SF),False,public,
+phq4_depressed,Current Affect (PANAS-SF),False,public,
+phq4_nointerest,Current Affect (PANAS-SF),False,public,
+pss_not_in_control,Current Affect (PANAS-SF),False,public,
+pss_selfesteem,Current Affect (PANAS-SF),False,public,
+pss4_satisfaction,Current Affect (PANAS-SF),False,public,
+pss_unbearable,Current Affect (PANAS-SF),False,public,
+stress_excessive,Stress & Coping,False,public,
+stress_type_workload,Stress & Coping,False,public,
+stress_type_performance,Stress & Coping,False,public,
+stress_type_instructor,Stress & Coping,False,public,
+stress_type_major,Stress & Coping,False,public,
+"stress_type_family
+(In 2020 - 2022:
+stress_type_family_general
+stress_type_family_covid)",Stress & Coping,False,public,
+stress_type_conflict,Stress & Coping,False,public,
+"stress_type_interpersonal_conflict
+(In 2020 - 2022:
+stress_type_interpersonal_conflict_general
+stress_type_interpersonal_conflict_covid)",Stress & Coping,False,public,
+"stress_type_financial
+(In 2020 - 2022:
+stress_type_financial_general
+stress_type_financial_covid)",Stress & Coping,False,public,
+stress_type_living,Stress & Coping,False,public,
+stress_type_health,Stress & Coping,False,public,
+"stress_type_safety
+(In 2020 - 2022:
+stress_type_safety_general
+stress_type_safety_covid)",Stress & Coping,False,public,
+"stress_type_harassment
+(In 2020 - 2022:
+stress_type_harassment_general
+stress_type_harassment_covid)",Stress & Coping,False,public,
+"stress_type_criticism
+(In 2020 - 2022:
+stress_type_criticism_general
+stress_type_criticism_covid)",Stress & Coping,False,public,
+"stress_type_rejection
+(In 2020 - 2022:
+stress_type_rejection_general
+stress_type_rejection_covid)",Stress & Coping,False,public,
+stress_type_barrier,Stress & Coping,False,public,
+"stress_type_incompetence
+(In 2020 - 2022I:
+stress_type_incompetence_general
+stress_type_incompetence_covid)",Stress & Coping,False,public,
+"stress_type_other
+(In 2020 - 2022:
+stress_type_other_general
+stress_type_other_covid)",Stress & Coping,False,public,
+"stress_type_not
+(In 2020 - 2022:
+stress_type_not_general
+stress_type_not_covid)",Stress & Coping,False,public,
+stress_type_other_text,Stress & Coping,True,dua,free-text override
+"stress_type_academic_general
+stress_type_academic_covid",Stress & Coping,False,public,
+"stress_type_barrier2learnTask_general
+stress_type_barrier2learnTask_covid",Stress & Coping,False,public,
+"stress_type_barrier2learnEnv_general
+stress_type_barrier2learnEnv_covid",Stress & Coping,False,public,
+"stress_type_barrier2other_general
+stress_type_barrier2other_covid",Stress & Coping,False,public,
+"stress_type_homeDuty_general
+stress_type_homeDuty_covid",Stress & Coping,False,public,
+"stress_type_roommate_conflict_general
+stress_type_roommate_conflict_covid",Stress & Coping,False,public,
+"stress_type_isolation_general
+stress_type_isolation_covid",Stress & Coping,False,public,
+"stress_type_familyRisk_general
+stress_type_familyRisk_covid",Stress & Coping,False,public,
+"stress_type_familySick_general
+stress_type_familySick_covid",Stress & Coping,False,public,
+"stress_type_chronicIllness_general
+stress_type_chronicIllness_covid",Stress & Coping,False,public,
+"stress_type_currentIllness_general
+stress_type_currentIllness_covid",Stress & Coping,False,public,
+"stress_type_covidExposure_general
+stress_type_covidExposure_covid",Stress & Coping,False,public,
+"stress_type_otherFamily_general
+stress_type_otherFamily_covid",Stress & Coping,False,public,
+stress_severity,Stress & Coping,False,public,
+stress_most_severe,Stress & Coping,False,public,
+strategy_success,Stress & Coping,False,public,
+stress_no_control,Stress & Coping,False,public,
+strategy_primary,Stress & Coping,False,public,
+strategy_plan,Stress & Coping,False,public,
+strategy_action,Stress & Coping,False,public,
+strategy_ignorance,Stress & Coping,False,public,
+strategy_support,Stress & Coping,False,public,
+strategy_positive,Stress & Coping,False,public,
+strategy_substance,Stress & Coping,False,dua,substance-use item in an open block; DUA like the other EMA substance items
+strategy_giveup,Stress & Coping,False,public,
+strategy_distraction,Stress & Coping,False,public,
+strategy_religion,Stress & Coping,False,public,
+strategy_food,Stress & Coping,False,public,
+strategy_nothing,Stress & Coping,False,public,
+strategy_other,Stress & Coping,False,public,
+strategy_not,Stress & Coping,False,public,
+strategy_selfComfort,Stress & Coping,False,public,
+strategy_escape,Stress & Coping,False,public,
+strategy_adviceOthers,Stress & Coping,False,public,
+strategy_adviceSameExp,Stress & Coping,False,public,
+strategy_ridicule,Stress & Coping,False,public,
+strategy_endure,Stress & Coping,False,public,
+strategy_selfBlame,Stress & Coping,False,public,
+strategy_stayActive,Stress & Coping,False,public,
+strategy_primary_other_text,Stress & Coping,True,dua,free-text override
+stress_excessive_thursday,Stress & Coping,False,public,
+stress_excessive_friday,Stress & Coping,False,public,
+stress_excessive_saturday,Stress & Coping,False,public,
+stress_excessive_not,Stress & Coping,False,public,
+stress_today,Stress & Coping,False,public,
+social_interactions_num,Social Interactions,False,public,
+social_interactions_face2face,Social Interactions,False,public,
+social_interactions_desire,Social Interactions,False,public,
+social_interactions_connected,Social Interactions,False,public,
+community_discussion_covid,Community & Online Interaction,False,public,
+community_united_covid,Community & Online Interaction,False,public,
+community_isolated_covid,Community & Online Interaction,False,public,
+community_online_video,Community & Online Interaction,False,public,
+community_online_voice,Community & Online Interaction,False,public,
+community_online_text,Community & Online Interaction,True,dua,free-text override
+community_online_video_group,Community & Online Interaction,False,public,
+community_online_website,Community & Online Interaction,False,public,
+community_satisfy_video,Community & Online Interaction,False,public,
+community_satisfy_voice,Community & Online Interaction,False,public,
+community_satisfy_text,Community & Online Interaction,True,dua,free-text override
+community_satisfy_video_group,Community & Online Interaction,False,public,
+community_satisfy_website,Community & Online Interaction,False,public,
+belongingness_uw,Belongingness,False,public,
+emotion_regulation,Emotion Regulation,False,public,
+resources_tank,Emotional Resources,False,public,
+resources_thinking,Emotional Resources,False,public,
+resources_looking4ward,Emotional Resources,False,public,
+resources_managing_time,Emotional Resources,False,public,
+resources_worried_grades,Emotional Resources,False,public,
+resources_supported_emotionally,Emotional Resources,False,public,
+resources_support_guidance,Emotional Resources,False,public,
+resources_good_health,Emotional Resources,False,public,
+resources_tired,Emotional Resources,False,public,
+mindful_noemotion,Mindful Attention Awareness Scale - State (MAAS-S),False,public,
+maas_noaware,Mindful Attention Awareness Scale - State (MAAS-S),False,public,
+maas_rush_through,Mindful Attention Awareness Scale - State (MAAS-S),False,public,
+maas_walk_fast,Mindful Attention Awareness Scale - State (MAAS-S),False,public,
+maas_walk_quickly,Mindful Attention Awareness Scale - State (MAAS-S),False,public,
+maas_no_attention,Mindful Attention Awareness Scale - State (MAAS-S),False,public,
+TM_study_time,Time Management (TM),False,public,
+TM_assignments,Time Management (TM),False,public,
+TM_good_skills,Time Management (TM),False,public,
+sleep_bed_time_text,Daily Sleep Diary,True,public,free-text override; insensitive sleep time/duration free-text (PI review)
+sleep_asleep_time_text,Daily Sleep Diary,True,public,free-text override; insensitive sleep time/duration free-text (PI review)
+sleep_minutes_fall_asleep,Daily Sleep Diary,False,public,
+sleep_morning_wake_text,Daily Sleep Diary,True,public,free-text override; insensitive sleep time/duration free-text (PI review)
+sleep_wake_count,Daily Sleep Diary,False,public,
+sleep_awakening_minutes_text,Daily Sleep Diary,True,public,free-text override; insensitive sleep time/duration free-text (PI review)
+sleep_how_tired,Daily Sleep Diary,False,public,
+sleep_hours_text,Daily Sleep Diary,True,public,free-text override; insensitive sleep time/duration free-text (PI review)
+unfair_yesno,Everyday Unfair Treatment,False,dua,
+unfair_national,Everyday Unfair Treatment,False,dua,
+unfair_race,Everyday Unfair Treatment,False,dua,
+unfair_gender,Everyday Unfair Treatment,False,dua,
+unfair_orientation,Everyday Unfair Treatment,False,dua,
+unfair_intelligence,Everyday Unfair Treatment,False,dua,
+unfair_major,Everyday Unfair Treatment,False,dua,
+unfair_learning,Everyday Unfair Treatment,False,dua,
+unfair_income,Everyday Unfair Treatment,False,dua,
+unfair_age,Everyday Unfair Treatment,False,dua,
+unfair_religion,Everyday Unfair Treatment,False,dua,
+unfair_disability,Everyday Unfair Treatment,False,dua,
+unfair_height,Everyday Unfair Treatment,False,dua,
+unfair_weight,Everyday Unfair Treatment,False,dua,
+unfair_appearance,Everyday Unfair Treatment,False,dua,
+unfair_view,Everyday Unfair Treatment,False,dua,
+unfair_other,Everyday Unfair Treatment,False,dua,
+unfair_not,Everyday Unfair Treatment,False,dua,
+unfair_other_text,Everyday Unfair Treatment,True,dua,
+unfair_covid,Everyday Unfair Treatment,False,dua,
+unfair_status,Everyday Unfair Treatment,False,dua,
+unfair_how_discourtesy,Everyday Unfair Treatment,False,dua,
+unfair_how_disrespect,Everyday Unfair Treatment,False,dua,
+unfair_how_poor_service,Everyday Unfair Treatment,False,dua,
+unfair_how_unintelligent,Everyday Unfair Treatment,False,dua,
+unfair_how_afraid,Everyday Unfair Treatment,False,dua,
+unfair_how_dishonest,Everyday Unfair Treatment,False,dua,
+unfair_how_superior,Everyday Unfair Treatment,False,dua,
+unfair_how_excluded,Everyday Unfair Treatment,False,dua,
+unfair_how_insulted,Everyday Unfair Treatment,False,dua,
+unfair_how_harassed,Everyday Unfair Treatment,False,dua,
+unfair_how_unable2join,Everyday Unfair Treatment,False,dua,
+unfair_how_hardworking,Everyday Unfair Treatment,False,dua,
+unfair_how_not,Everyday Unfair Treatment,False,dua,
+unfair_who_friend,Everyday Unfair Treatment,False,dua,
+unfair_who_classmate,Everyday Unfair Treatment,False,dua,
+unfair_who_ta,Everyday Unfair Treatment,False,dua,
+unfair_who_instructor,Everyday Unfair Treatment,False,dua,
+unfair_who_staff,Everyday Unfair Treatment,False,dua,
+unfair_who_office,Everyday Unfair Treatment,False,dua,
+unfair_who_other,Everyday Unfair Treatment,False,dua,
+unfair_who_not,Everyday Unfair Treatment,False,dua,
+unfair_who_other_text,Everyday Unfair Treatment,True,dua,
+unfair_where_class,Everyday Unfair Treatment,False,dua,
+unfair_where_lab,Everyday Unfair Treatment,False,dua,
+unfair_where_study,Everyday Unfair Treatment,False,dua,
+unfair_where_oncampus,Everyday Unfair Treatment,False,dua,
+unfair_where_home,Everyday Unfair Treatment,False,dua,
+unfair_where_offcampus,Everyday Unfair Treatment,False,dua,
+unfair_where_other,Everyday Unfair Treatment,False,dua,
+unfair_where_not,Everyday Unfair Treatment,False,dua,
+unfair_where_oncampus_text,Everyday Unfair Treatment,True,dua,
+unfair_where_other_text,Everyday Unfair Treatment,True,dua,
+unfair_excluded,Everyday Unfair Treatment,False,dua,
+unfair_when,Everyday Unfair Treatment,False,dua,
+unfair_stress,Everyday Unfair Treatment,False,dua,
+unfair_coping_act,Everyday Unfair Treatment,False,dua,
+unfair_coping_prove,Everyday Unfair Treatment,False,dua,
+unfair_coping_accept,Everyday Unfair Treatment,False,dua,
+unfair_coping_advice,Everyday Unfair Treatment,False,dua,
+unfair_coping_blame,Everyday Unfair Treatment,False,dua,
+unfair_coping_socialize,Everyday Unfair Treatment,False,dua,
+unfair_coping_noidea,Everyday Unfair Treatment,False,dua,
+unfair_coping_noblame,Everyday Unfair Treatment,False,dua,
+unfair_coping_distract,Everyday Unfair Treatment,False,dua,
+unfair_coping_faceoff,Everyday Unfair Treatment,False,dua,
+unfair_coping_stuck,Everyday Unfair Treatment,False,dua,
+unfair_coping_other,Everyday Unfair Treatment,False,dua,
+unfair_coping_not,Everyday Unfair Treatment,False,dua,
+unfair_coping_other_text,Everyday Unfair Treatment,True,dua,
+unfair_treatment_today,Everyday Unfair Treatment,False,dua,
+unfair_treatment_lastWed,Everyday Unfair Treatment,False,dua,
+unfair_treatment_lastThur,Everyday Unfair Treatment,False,dua,
+unfair_treatment_lastFri,Everyday Unfair Treatment,False,dua,
+unfair_treatment_lastSun,Everyday Unfair Treatment,False,dua,
+unfair_treatment_lastMon,Everyday Unfair Treatment,False,dua,
+unfair_treatment_other_days_not,Everyday Unfair Treatment,False,dua,
+a11y_barriers,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_class,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_academic,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_health,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_event,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_phys_env,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_peers,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_social_norms,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_professor,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_acad_staff,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_tech,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_myself,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_other,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_other_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_phys_env,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_peers,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_social_norms,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_professor,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_acad_staff,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_tech,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_myself,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_other,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_other_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+a11y_health_phys_env,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_health_social_norms,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_health_med_staff,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_health_tech,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_health_myself,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_health_other,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_health_other_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+a11y_social_phys_env,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_peers,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_social_norms,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_friends,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_family,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_tech,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_myself,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_other,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_social_other_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+a11y_most_notable_concerns,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_act,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_prove,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_accept,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_advice,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_blame,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_socialize,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_noidea,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_noblame,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_distract,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_faceoff,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_stereotype,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_other,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_other_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_dis_friends,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_nondis_friends,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_family,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_drs,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_mentor,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_professor,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_not_talk,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_tech_issue,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_tech_issue_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+a11y_accomp_goals,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_drs,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_myself,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_ally,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_peer,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_professor,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_TA,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_other,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_who_other_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+a11y_satification,Accessibility Barriers,False,drop,removed from the release by the authors (not released in any tier)
+a11y_time2resolve_text,Accessibility Barriers,True,drop,removed from the release by the authors (not released in any tier)
+stimulant_yesno,Alcohol Use,False,dua,
+alcohol_yesno,Alcohol Use,False,dua,
+alcohol_amount,Alcohol Use,False,dua,
+alcohol_duration,Alcohol Use,False,dua,
+alcohol_start,Alcohol Use,False,dua,
+drug_yesno,Drug Use,False,dua,
+drug_not,Drug Use,False,dua,
+drug_cannabis,Drug Use,False,dua,
+drug_cocaine,Drug Use,False,dua,
+drug_stimulant,Drug Use,False,dua,
+drug_methamphetamine,Drug Use,False,dua,
+drug_inhalant,Drug Use,False,dua,
+drug_sedative,Drug Use,False,dua,
+drug_hallucinogens,Drug Use,False,dua,
+drug_opioids_street,Drug Use,False,dua,
+drug_opioids_prescribed,Drug Use,False,dua,
+drug_other,Drug Use,False,dua,
+drug_other_text,Drug Use,True,dua,
+drug_duration,Drug Use,False,dua,
+drug_when,Drug Use,False,dua,
+substance_negative,Drug Use,False,dua,
+substance_alone,Drug Use,False,dua,
+marijuana_when,Marijuna Use,False,dua,
+marijuana_high,Marijuna Use,False,dua,
+marijuana_high_hours_text,Marijuna Use,True,dua,
+marijuana_how,Marijuna Use,False,dua,
+marijuana_how_other_text,Marijuna Use,True,dua,
+marijuana_urge,Marijuna Use,False,dua,
+activity_project,Activity,False,public,
+activity_research,Activity,False,public,
+activity_studying,Activity,False,public,
+activity_class,Activity,False,public,
+activity_chores,Activity,False,public,
+activity_self_care,Activity,False,public,
+activity_eating,Activity,False,public,
+activity_drinking,Activity,False,public,
+activity_alcohol,Activity,False,dua,substance-use item in an open block; DUA like the other EMA substance items
+activity_smoking,Activity,False,dua,substance-use item in an open block; DUA like the other EMA substance items
+activity_job,Activity,False,public,
+activity_exercise,Activity,False,public,
+activity_socializing,Activity,False,public,
+activity_sleeping,Activity,False,public,
+activity_hobby,Activity,False,public,
+activity_traveling,Activity,False,public,
+activity_other,Activity,False,public,
+activity_other_text,Activity,True,dua,free-text override
+activity_academic,Activity,False,public,
+activity_work,Activity,False,public,
+activity_chat_inperson,Activity,False,public,
+activity_chat_online,Activity,False,public,
+activity_meditating,Activity,False,public,
+activity_hygeine,Activity,False,public,
+CE_expose2covid,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+CE_reason2expose,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+CE_action_quarantine,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+CE_action_test,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+CE_action_consult,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+CE_action_online_info,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+CE_action_brochure,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+CE_action_other,COVID-19 Exposure,False,drop,COVID-19 exposure; not released
+exercise_duration,Physical Activity & Fatigue,False,public,
+fatigue_poor_sleep,Physical Activity & Fatigue,False,public,
+fatigue_pain,Physical Activity & Fatigue,False,public,
+fatigue_homesick,Physical Activity & Fatigue,False,public,
+fatigue_skip_class,Physical Activity & Fatigue,False,public,
+fatigue_why_skip_class,Physical Activity & Fatigue,False,public,
+fatigue_why_skip_class_text,Physical Activity & Fatigue,True,dua,free-text override
+school_online_attendence,School Engagement,False,public,
+school_talk2peer_inclass,School Engagement,False,public,
+school_question_inclass,School Engagement,False,public,
+school_peerquestion_inclass,School Engagement,False,public,
+school_groupwork_outclass,School Engagement,False,public,
+school_officehours_attendence,School Engagement,False,public,
+school_oncampus,School Engagement,False,public,
+concern_productive,Student Concerns & Workload,False,public,
+concern_hours_academia_text,Student Concerns & Workload,True,dua,free-text override
+concern_free_time_text,Student Concerns & Workload,True,dua,free-text override
+concern_excessive,Student Concerns & Workload,False,public,
+concern_emotionally_drained,Student Concerns & Workload,False,public,
+concern_workload,Student Concerns & Workload,False,public,
+concern_professor,Student Concerns & Workload,False,public,
+concern_students_stress,Student Concerns & Workload,False,public,
+concern_students_sleep,Student Concerns & Workload,False,public,
+concern_emotion_support,Student Concerns & Workload,False,public,
+overallDay_worst_part_text,Overall Day Quality,True,dua,free-text override
+overallDay_how_bad,Overall Day Quality,False,public,
+overallDay_best_part_text,Overall Day Quality,True,dua,free-text override
+overallDay_how_good,Overall Day Quality,False,public,
+orientation,,False,managed,"demographic column, managed access (not deposited)"
+orientation_text,,True,managed,"demographic column, managed access (not deposited)"
+minority,,False,managed,"demographic column, managed access (not deposited)"
+minority_text,,True,managed,"demographic column, managed access (not deposited)"
+relationship,,False,managed,"demographic column, managed access (not deposited)"
+relationship_text,,True,managed,"demographic column, managed access (not deposited)"
+housing,,False,managed,"demographic column, managed access (not deposited)"
+housing_text,,True,managed,"demographic column, managed access (not deposited)"
+EDS_other/EDS_other_text,,True,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_other/CEDH_other_text,,True,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_other_coping/CEDH_other_coping_text,,True,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_other/MED_other_text,,True,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_other_reason/MED_other_reason_text,,True,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_month/MLE_day/MLE_year,,False,drop,sensitive-scale item; not released (scale ships composite/summary only)
+stress_text_topics,,False,drop,topic tags derived from free text; not released
+MLE_simple_bigT_pre1,,False,drop,winter 2018 responses contradict spring 2018; not released
+MLE_count_pre1,,False,drop,winter 2018 responses contradict spring 2018; not released
+CE_action_other_text,,True,drop,COVID-19 exposure; not released
+PTSD,,False,public,scale composite Public (individual items not released)
+EDS,,False,public,scale composite Public (individual items not released)
+CEDH,,False,public,scale composite Public (individual items not released)
+BDI2,,False,public,scale composite Public (individual items not released)
+MED,,False,dua,scale summary/composite DUA (individual items not released)
+BYAACQ,,False,dua,scale summary/composite DUA (individual items not released)
+CSU_smoking,,False,dua,scale summary/composite DUA (individual items not released)
+CSU_marijuana,,False,dua,scale summary/composite DUA (individual items not released)
+MLE,,False,dua,scale summary/composite DUA (individual items not released)
+MLE_simple,,False,dua,scale summary/composite DUA (individual items not released)
+MLE_simple_bigT,,False,dua,scale summary/composite DUA (individual items not released)
+ACE,,False,dua,scale summary/composite DUA (individual items not released)
+MLE_year,,False,drop,MLE item/variant; not released (composite-only)
+MLE_count_quarter,,False,drop,MLE item/variant; not released (composite-only)
+AutGPA,,False,managed,"GPA composite (FERPA); managed access, not deposited"
+WinGPA,,False,managed,"GPA composite (FERPA); managed access, not deposited"
+SprGPA,,False,managed,"GPA composite (FERPA); managed access, not deposited"
+CUMGPA,,False,managed,"GPA composite (FERPA); managed access, not deposited"

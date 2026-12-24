@@ -1,0 +1,566 @@
+variable_name,tier,reason
+gender,managed,"banner-fill: demographic, managed access (not deposited)"
+gender_text,managed,"banner-fill: demographic, managed access (not deposited)"
+sex,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_white,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_white_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_black,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_black_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_african,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_african_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_latinx,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_latinx_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_asian,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_asian_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_east_asian,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_east_asian_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_south_asian,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_south_asian_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_middleeastern_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_hawaii_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_hawaii,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_pacificIsl,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_native,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_native_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_alaska,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_alaska_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_other,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_other_text,managed,"banner-fill: demographic, managed access (not deposited)"
+ethnicity_na,managed,"banner-fill: demographic, managed access (not deposited)"
+handedness,managed,"banner-fill: demographic, managed access (not deposited)"
+residence_location,managed,"banner-fill: demographic, managed access (not deposited)"
+numinhouse,managed,"banner-fill: demographic, managed access (not deposited)"
+inhouse_spouse,managed,"banner-fill: demographic, managed access (not deposited)"
+inhouse_kid,managed,"banner-fill: demographic, managed access (not deposited)"
+inhouse_parents,managed,"banner-fill: demographic, managed access (not deposited)"
+inhouse_relatives,managed,"banner-fill: demographic, managed access (not deposited)"
+inhouse_nonRelatives,managed,"banner-fill: demographic, managed access (not deposited)"
+student_international,managed,"banner-fill: demographic, managed access (not deposited)"
+student_veteran,managed,"banner-fill: demographic, managed access (not deposited)"
+student_athlete,managed,"banner-fill: demographic, managed access (not deposited)"
+student_commuter,managed,"banner-fill: demographic, managed access (not deposited)"
+student_fratsoror,managed,"banner-fill: demographic, managed access (not deposited)"
+student_disabled,managed,"banner-fill: demographic, managed access (not deposited)"
+student_1stGen,managed,"banner-fill: demographic, managed access (not deposited)"
+generation,managed,"banner-fill: demographic, managed access (not deposited)"
+disability_confirm,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_not,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_sensory,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_mobility,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_learning,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_mental,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_na,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_ADHD,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_autism,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_blind,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_deaf,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_health_condition,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+disability_speech,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+drs_registered,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+drs_services,drop,typed demographic answer; not released
+parent_edu_parent1,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+parent_edu_parent2,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+parent_edu_mother,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+parent_edu_father,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_english,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_spanish,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_portuguese,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_japanese,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_mandarin,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_cantonese,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_korean,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_hindi,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_french,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_german,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_dutch,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_russian,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_filipino,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_vietnamese,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_other,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_na,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+language_text,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_CaS,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_built_env,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_biz,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_edu,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_eng,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_env,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_allen,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_is,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_med,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_nursing,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_public_health,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_social_work,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+college_na,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+major_status,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+major_status_text,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+major,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+second_major_yesno,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+second_major,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+DTC,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+employment_oncampus,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+employment_workstudy,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+employment_neither,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+workhours,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+financial_aid,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+income,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+family_size,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung1,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung2,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung3,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung4,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung5,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung6,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung7,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung8,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung9,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+SES_Ladder_rung10,managed,"managed access (measure prefix): demographic / identifier, not deposited"
+BFI10_reserved,public,banner-fill: measure=Public (xlsx)
+BFI10_trusting,public,banner-fill: measure=Public (xlsx)
+BFI10_lazy,public,banner-fill: measure=Public (xlsx)
+BFI10_relaxed,public,banner-fill: measure=Public (xlsx)
+BFI10_artistic,public,banner-fill: measure=Public (xlsx)
+BFI10_outgoing,public,banner-fill: measure=Public (xlsx)
+BFI10_nitpicker,public,banner-fill: measure=Public (xlsx)
+BFI10_thorough,public,banner-fill: measure=Public (xlsx)
+BFI10_nervous,public,banner-fill: measure=Public (xlsx)
+BFI10_imaginative,public,banner-fill: measure=Public (xlsx)
+age,managed,"banner-fill: demographic, managed access (not deposited)"
+USborn,managed,"banner-fill: demographic, managed access (not deposited)"
+UScitizen,managed,"banner-fill: demographic, managed access (not deposited)"
+USyears,managed,"banner-fill: demographic, managed access (not deposited)"
+BDI2_sadness,public,banner-fill: measure=Public (xlsx)
+BDI2_pessimism,public,banner-fill: measure=Public (xlsx)
+BDI2_failure,public,banner-fill: measure=Public (xlsx)
+BDI2_pleasure,public,banner-fill: measure=Public (xlsx)
+BDI2_guilt,public,banner-fill: measure=Public (xlsx)
+BDI2_punishment,public,banner-fill: measure=Public (xlsx)
+BDI2_self_dislike,public,banner-fill: measure=Public (xlsx)
+BDI2_self_criticalness,public,banner-fill: measure=Public (xlsx)
+BDI2_suicidal,drop,suicidal-ideation item; not released (composite only)
+BDI2_crying,public,banner-fill: measure=Public (xlsx)
+BDI2_agitation,public,banner-fill: measure=Public (xlsx)
+BDI2_interest,public,banner-fill: measure=Public (xlsx)
+BDI2_indecisiveness,public,banner-fill: measure=Public (xlsx)
+BDI2_worth,public,banner-fill: measure=Public (xlsx)
+BDI2_energy,public,banner-fill: measure=Public (xlsx)
+BDI2_sleep,public,banner-fill: measure=Public (xlsx)
+BDI2_irritability,public,banner-fill: measure=Public (xlsx)
+BDI2_appetite,public,banner-fill: measure=Public (xlsx)
+BDI2_concentration,public,banner-fill: measure=Public (xlsx)
+BDI2_fatigue,public,banner-fill: measure=Public (xlsx)
+BDI2_sex,public,banner-fill: measure=Public (xlsx)
+CESD_bothered,public,banner-fill: measure=Public (xlsx)
+CESD_appetite,public,banner-fill: measure=Public (xlsx)
+CESD_blues,public,banner-fill: measure=Public (xlsx)
+CESD_good,public,banner-fill: measure=Public (xlsx)
+CESD_concentration,public,banner-fill: measure=Public (xlsx)
+CESD_depressed,public,banner-fill: measure=Public (xlsx)
+CESD_effort,public,banner-fill: measure=Public (xlsx)
+CESD_hopeful,public,banner-fill: measure=Public (xlsx)
+CESD_failure,public,banner-fill: measure=Public (xlsx)
+CESD_restless,public,banner-fill: measure=Public (xlsx)
+CESD_happy,public,banner-fill: measure=Public (xlsx)
+CESD_lesstalk,public,banner-fill: measure=Public (xlsx)
+CESD_fearful,public,banner-fill: measure=Public (xlsx)
+CESD_lonely,public,banner-fill: measure=Public (xlsx)
+CESD_unfriendly,public,banner-fill: measure=Public (xlsx)
+CESD_life,public,banner-fill: measure=Public (xlsx)
+CESD_crying,public,banner-fill: measure=Public (xlsx)
+CESD_sad,public,banner-fill: measure=Public (xlsx)
+CESD_dislike,public,banner-fill: measure=Public (xlsx)
+CESD_get_going,public,banner-fill: measure=Public (xlsx)
+orientation,managed,"demographic column, managed access (not deposited)"
+orientation_text,managed,"demographic column, managed access (not deposited)"
+minority,managed,"demographic column, managed access (not deposited)"
+minority_text,managed,"demographic column, managed access (not deposited)"
+relationship,managed,"demographic column, managed access (not deposited)"
+relationship_text,managed,"demographic column, managed access (not deposited)"
+housing,managed,"demographic column, managed access (not deposited)"
+housing_text,managed,"demographic column, managed access (not deposited)"
+foodSecurity_balanced,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_skip,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_eat_less,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_hungry,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_resource,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+foodSecurity_resource_yes,drop,free-text (names a specific resource); not released
+foodSecurity_resource_no,drop,free-text (explains why not); not released
+foodSecurity_ask_others,dua,"food-security item; DUA (no composite; sensitive, not identifiable)"
+PTSD_memories,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_dreams,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_reliving,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_upset,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_reaction,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_avoid_internal,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_avoid_external,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_memoryloss,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_disbelief,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_blame,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_shame,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_loss_interest,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_cutoff,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_no_positive,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_irritable,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_risky,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_vigilant,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_startled,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_concentration,drop,sensitive-scale item; not released (scale ships composite/summary only)
+PTSD_sleep,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_courtesy,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_respect,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_service,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_not_smart,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_afraid,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_dishonest,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_lookdown,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_insulted,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_threatened,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_covid,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_national,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_gender,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_race,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_age,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_religion,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_height,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_weight,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_orientation,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_income,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_intelligence,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_major,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_learning,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_disability,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_appearance,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_view,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_other/EDS_other_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_what,drop,sensitive-scale item; not released (scale ships composite/summary only)
+EDS_why,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_job,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_opinion,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_watched,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_supervisor_joke,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_supervisor_joke2,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_peer_joke,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_peer_joke2,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_work,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_ignored,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_lookdown,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_privilege,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_embarassed,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_sad,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_angry,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_hurt,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_scared,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_humiliated,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_vengeful,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_inferior,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_resigned,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_indifferent,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_other/CEDH_other_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_feelings,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_stress,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_act,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_prove,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_accept,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_advice,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_blame,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_socialize,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_noidea,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_noblame,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_distract,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_faceoff,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_stuck,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_other_coping/CEDH_other_coping_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CEDH_coping,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_education,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_scholarship,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_inferior,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_other/MED_other_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_national,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_gender,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_race,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_age,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_religion,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_height,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_weight,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_orientation,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_income,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_intelligence,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_major,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_learning,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_disability,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_appearance,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_view,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MED_other_reason/MED_other_reason_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_insult,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_hurt,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_slap,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_marks,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_sexual,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_be_sexual,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_attempt_intercourse,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_intercourse,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_alcoholic,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_drugs,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_depressed,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_suicidal,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_mistreat,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_hit,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_repeat,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_mother_threat,drop,sensitive-scale item; not released (scale ships composite/summary only)
+ACE_imprisoned,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_embarrassing,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_hangover,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_thrownup,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_unplanned,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_risky,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_passout,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_more,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_regret,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_memory,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_driving,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_absent,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_sex,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_limit,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_rude,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_displaced,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_selfblame,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_tired,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_work,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_time,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_neglect,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_conflict,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_overweight,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_appearance,drop,sensitive-scale item; not released (scale ships composite/summary only)
+BYAACQ_breakfast,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke_everyday,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke_amount,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoke_days,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoking_length,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoking_length_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_smoking_age,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_nicotine_yesno,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_nicotine_type,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_nicotine_freq,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_freq,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_number,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_alone,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_alone_prc,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_age,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_intoxicated,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_regular,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_amount,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_injured,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_alcohol_cutdown,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_use,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_days30,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_daysweek,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_last30,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_times,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_high,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_high_hours,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_days_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_money_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_morning,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_afternoon,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_evening,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_night,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_na,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_alcohol,drop,sensitive-scale item; not released (scale ships composite/summary only)
+CSU_marijuana_method,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_choose_major_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_change_major_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_drop_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_missclass_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_disagree_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_cheating_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_workload_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_grades_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_repeat_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_partner_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_roommate_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_family_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_divorce_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_see_family_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_family_health_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_death_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_illness_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_injury_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_partner_never,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_pregnant_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_legal_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_income_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_financial_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_living_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_assault_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_sexual_assault_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_rape_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_violence_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_weapon_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_ridicule_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_bystander_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_other_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_homicide_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_support_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_neglected_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_alcoholic_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_drugs_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_mental_ill_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_prison_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_tension_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_isolated_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_family_positive_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_quarantine_family_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_positive_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_quarantine_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_family_income_loss_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_COVID_income_loss_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_housing_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_hurt_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_online_stalking_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_sexual_harassment_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_discrimination_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_family_suicide_x,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_seek_support,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_role,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_distraction,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_giveup,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_accept,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_feelings,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_change,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_emotional_support,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_deny,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_letout,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_substance,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_reappraisal,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_advice,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_selfblame,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_pray,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_humor,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_coping_noidea,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_type,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_month/MLE_day/MLE_year,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_when,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_start,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_most_diff_when,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_end,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_count,dua,scale summary/composite DUA (individual items not released)
+MLE_count_text,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_stress,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_control,drop,sensitive-scale item; not released (scale ships composite/summary only)
+MLE_threat,drop,sensitive-scale item; not released (scale ships composite/summary only)
+workstart,drop,typed demographic answer; not released
+workend,drop,typed demographic answer; not released
+stress_text_topics,drop,topic tags derived from free text; not released
+activity_alcohol,dua,substance-use item in an open block; DUA like the other EMA substance items
+activity_smoking,dua,substance-use item in an open block; DUA like the other EMA substance items
+strategy_substance,dua,substance-use item in an open block; DUA like the other EMA substance items
+MLE_simple_bigT_pre1,drop,winter 2018 responses contradict spring 2018; not released
+MLE_count_pre1,drop,winter 2018 responses contradict spring 2018; not released
+CE_expose2covid,drop,COVID-19 exposure; not released
+CE_reason2expose,drop,COVID-19 exposure; not released
+CE_action_quarantine,drop,COVID-19 exposure; not released
+CE_action_test,drop,COVID-19 exposure; not released
+CE_action_consult,drop,COVID-19 exposure; not released
+CE_action_online_info,drop,COVID-19 exposure; not released
+CE_action_brochure,drop,COVID-19 exposure; not released
+CE_action_other,drop,COVID-19 exposure; not released
+CE_action_other_text,drop,COVID-19 exposure; not released
+PTSD,public,scale composite Public (individual items not released)
+EDS,public,scale composite Public (individual items not released)
+CEDH,public,scale composite Public (individual items not released)
+BDI2,public,scale composite Public (individual items not released)
+MED,dua,scale summary/composite DUA (individual items not released)
+BYAACQ,dua,scale summary/composite DUA (individual items not released)
+CSU_smoking,dua,scale summary/composite DUA (individual items not released)
+CSU_marijuana,dua,scale summary/composite DUA (individual items not released)
+MLE,dua,scale summary/composite DUA (individual items not released)
+MLE_simple,dua,scale summary/composite DUA (individual items not released)
+MLE_simple_bigT,dua,scale summary/composite DUA (individual items not released)
+ACE,dua,scale summary/composite DUA (individual items not released)
+MLE_year,drop,MLE item/variant; not released (composite-only)
+MLE_count_quarter,drop,MLE item/variant; not released (composite-only)
+PSQI_duration_text,public,insensitive sleep time/duration free-text (PI review)
+sleep_bed_time_text,public,insensitive sleep time/duration free-text (PI review)
+sleep_asleep_time_text,public,insensitive sleep time/duration free-text (PI review)
+sleep_morning_wake_text,public,insensitive sleep time/duration free-text (PI review)
+sleep_awakening_minutes_text,public,insensitive sleep time/duration free-text (PI review)
+sleep_hours_text,public,insensitive sleep time/duration free-text (PI review)
+a11y_barriers,drop,removed from the release by the authors (not released in any tier)
+a11y_class,drop,removed from the release by the authors (not released in any tier)
+a11y_academic,drop,removed from the release by the authors (not released in any tier)
+a11y_health,drop,removed from the release by the authors (not released in any tier)
+a11y_social_event,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_phys_env,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_peers,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_social_norms,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_professor,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_acad_staff,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_tech,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_myself,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_other,drop,removed from the release by the authors (not released in any tier)
+a11y_inclass_other_text,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_phys_env,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_peers,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_social_norms,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_professor,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_acad_staff,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_tech,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_myself,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_other,drop,removed from the release by the authors (not released in any tier)
+a11y_outsideclass_other_text,drop,removed from the release by the authors (not released in any tier)
+a11y_health_phys_env,drop,removed from the release by the authors (not released in any tier)
+a11y_health_social_norms,drop,removed from the release by the authors (not released in any tier)
+a11y_health_med_staff,drop,removed from the release by the authors (not released in any tier)
+a11y_health_tech,drop,removed from the release by the authors (not released in any tier)
+a11y_health_myself,drop,removed from the release by the authors (not released in any tier)
+a11y_health_other,drop,removed from the release by the authors (not released in any tier)
+a11y_health_other_text,drop,removed from the release by the authors (not released in any tier)
+a11y_social_phys_env,drop,removed from the release by the authors (not released in any tier)
+a11y_social_peers,drop,removed from the release by the authors (not released in any tier)
+a11y_social_social_norms,drop,removed from the release by the authors (not released in any tier)
+a11y_social_friends,drop,removed from the release by the authors (not released in any tier)
+a11y_social_family,drop,removed from the release by the authors (not released in any tier)
+a11y_social_tech,drop,removed from the release by the authors (not released in any tier)
+a11y_social_myself,drop,removed from the release by the authors (not released in any tier)
+a11y_social_other,drop,removed from the release by the authors (not released in any tier)
+a11y_social_other_text,drop,removed from the release by the authors (not released in any tier)
+a11y_most_notable_concerns,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_act,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_prove,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_accept,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_advice,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_blame,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_socialize,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_noidea,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_noblame,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_distract,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_faceoff,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_stereotype,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_other,drop,removed from the release by the authors (not released in any tier)
+a11y_respond_other_text,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_dis_friends,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_nondis_friends,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_family,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_drs,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_mentor,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_professor,drop,removed from the release by the authors (not released in any tier)
+a11y_sup_not_talk,drop,removed from the release by the authors (not released in any tier)
+a11y_tech_issue,drop,removed from the release by the authors (not released in any tier)
+a11y_tech_issue_text,drop,removed from the release by the authors (not released in any tier)
+a11y_accomp_goals,drop,removed from the release by the authors (not released in any tier)
+a11y_who_drs,drop,removed from the release by the authors (not released in any tier)
+a11y_who_myself,drop,removed from the release by the authors (not released in any tier)
+a11y_who_ally,drop,removed from the release by the authors (not released in any tier)
+a11y_who_peer,drop,removed from the release by the authors (not released in any tier)
+a11y_who_professor,drop,removed from the release by the authors (not released in any tier)
+a11y_who_TA,drop,removed from the release by the authors (not released in any tier)
+a11y_who_other,drop,removed from the release by the authors (not released in any tier)
+a11y_who_other_text,drop,removed from the release by the authors (not released in any tier)
+a11y_satification,drop,removed from the release by the authors (not released in any tier)
+a11y_time2resolve_text,drop,removed from the release by the authors (not released in any tier)
+AutGPA,managed,"GPA composite (FERPA); managed access, not deposited"
+WinGPA,managed,"GPA composite (FERPA); managed access, not deposited"
+SprGPA,managed,"GPA composite (FERPA); managed access, not deposited"
+CUMGPA,managed,"GPA composite (FERPA); managed access, not deposited"
